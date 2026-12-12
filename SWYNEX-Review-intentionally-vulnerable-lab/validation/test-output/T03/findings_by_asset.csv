@@ -1,0 +1,2 @@
+asset_id,task2_alert_count,analyzed_alerts,reconciles_with_task2,findings_total,findings_high,findings_medium,findings_low,risk_score,priority_rank,finding_ids
+LAB-01,8,1,NO,1,0,1,0,2,1,F-001

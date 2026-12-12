@@ -1,0 +1,4 @@
+asset_id,task2_alert_count,analyzed_alerts,reconciles_with_task2,findings_total,findings_high,findings_medium,findings_low,risk_score,priority_rank,finding_ids
+LAB-01,8,8,yes,3,0,3,0,6,2,F-003; F-004; F-005
+LAB-02,10,10,yes,5,2,3,0,12,1,F-001; F-002; F-006; F-007; F-008
+LAB-03,6,6,yes,3,0,3,0,6,3,F-009; F-010; F-011

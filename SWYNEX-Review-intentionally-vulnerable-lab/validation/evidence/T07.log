@@ -1,0 +1,11 @@
+$ review_lab.py --input validation/test-inputs/T07_duplicate_event_id.csv --out-dir validation/test-output/T07 --baseline input/log_analysis_task2.csv
+exit code: 0
+--- stdout ---
+Input: validation/test-inputs/T07_duplicate_event_id.csv  rows read: 2
+Baseline: baseline loaded from input/log_analysis_task2.csv (3 assets)
+Valid: 1  Rejected: 1  Findings: 1  No-finding: 0  Excluded (Task 2 FP): 0
+Findings by rule: {'D5': 1}
+  LAB-03: findings=1 score=2 rank=1 matches Task 2: NO
+  REJECTED line 3 (EVENT-9501): duplicate event_id
+Wrote outputs to validation/test-output/T07
+--- stderr ---

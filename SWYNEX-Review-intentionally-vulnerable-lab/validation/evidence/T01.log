@@ -1,0 +1,12 @@
+$ review_lab.py --input input/practice-data.csv --out-dir validation/test-output/T01 --baseline input/log_analysis_task2.csv
+exit code: 0
+--- stdout ---
+Input: input/practice-data.csv  rows read: 24
+Baseline: baseline loaded from input/log_analysis_task2.csv (3 assets)
+Valid: 24  Rejected: 0  Findings: 11  No-finding: 11  Excluded (Task 2 FP): 2
+Findings by rule: {'D1': 2, 'D2': 1, 'D3': 1, 'D4': 1, 'D5': 6}
+  LAB-01: findings=3 score=6 rank=2 matches Task 2: yes
+  LAB-02: findings=5 score=12 rank=1 matches Task 2: yes
+  LAB-03: findings=3 score=6 rank=3 matches Task 2: yes
+Wrote outputs to validation/test-output/T01
+--- stderr ---

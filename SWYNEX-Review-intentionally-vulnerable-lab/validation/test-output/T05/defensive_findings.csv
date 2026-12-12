@@ -1,0 +1,2 @@
+finding_id,rule_id,finding_severity,asset,event_id,service,event_type,event_severity,decision,title,evidence,recommendation
+F-001,D1,medium,LAB-02,EVENT-9302,Repair,access_denied,low,allow,Access denied event was allowed (control inconsistency),"EVENT-9302: severity=low, event_type=access_denied, decision=allow",Review the access-control logic and logging for this asset so an access_denied event is always enforced as a block; confirm whether the decision was recorded or applied incorrectly.

@@ -1,0 +1,2 @@
+finding_id,rule_id,finding_severity,asset,event_id,service,event_type,event_severity,decision,title,evidence,recommendation
+F-001,D2,high,LAB-03,EVENT-9401,Repair,configuration_change,high,allow,High-severity configuration change was allowed,"EVENT-9401: severity=high, event_type=configuration_change, decision=allow",Require approval and change control for high-severity configuration changes; apply deny-by-default and alert on unapproved changes.

@@ -1,0 +1,10 @@
+$ review_lab.py --input validation/test-inputs/T06_precedence.csv --out-dir validation/test-output/T06 --baseline input/log_analysis_task2.csv
+exit code: 0
+--- stdout ---
+Input: validation/test-inputs/T06_precedence.csv  rows read: 1
+Baseline: baseline loaded from input/log_analysis_task2.csv (3 assets)
+Valid: 1  Rejected: 0  Findings: 1  No-finding: 0  Excluded (Task 2 FP): 0
+Findings by rule: {'D2': 1}
+  LAB-03: findings=1 score=3 rank=1 matches Task 2: NO
+Wrote outputs to validation/test-output/T06
+--- stderr ---

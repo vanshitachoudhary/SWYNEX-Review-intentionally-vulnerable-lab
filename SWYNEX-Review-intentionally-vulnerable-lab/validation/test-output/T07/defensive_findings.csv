@@ -1,0 +1,2 @@
+finding_id,rule_id,finding_severity,asset,event_id,service,event_type,event_severity,decision,title,evidence,recommendation
+F-001,D5,medium,LAB-03,EVENT-9501,Repair,login,high,review,High-severity alert left in review (unresolved),"EVENT-9501: severity=high, event_type=login, decision=review",Set a triage deadline (SLA) for high-severity alerts and clear the review backlog so decisions are not left open.

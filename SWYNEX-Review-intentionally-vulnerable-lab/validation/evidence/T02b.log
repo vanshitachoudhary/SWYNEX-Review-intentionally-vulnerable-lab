@@ -1,0 +1,11 @@
+$ review_lab.py --input validation/test-inputs/T02b_blank_event_type.csv --out-dir validation/test-output/T02b --baseline input/log_analysis_task2.csv
+exit code: 0
+--- stdout ---
+Input: validation/test-inputs/T02b_blank_event_type.csv  rows read: 2
+Baseline: baseline loaded from input/log_analysis_task2.csv (3 assets)
+Valid: 1  Rejected: 1  Findings: 1  No-finding: 0  Excluded (Task 2 FP): 0
+Findings by rule: {'D5': 1}
+  LAB-01: findings=1 score=2 rank=1 matches Task 2: NO
+  REJECTED line 3 (EVENT-9002): empty event_type
+Wrote outputs to validation/test-output/T02b
+--- stderr ---

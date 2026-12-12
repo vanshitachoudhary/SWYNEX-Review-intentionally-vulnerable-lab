@@ -1,0 +1,10 @@
+# independent check (awk, not the Python script) of expected findings
+asset LAB-01 3
+asset LAB-02 5
+asset LAB-03 3
+rule D1 2  EVENT-0001(LAB-02) EVENT-0024(LAB-01)
+rule D2 1  EVENT-0022(LAB-02)
+rule D3 1  EVENT-0007(LAB-03)
+rule D4 1  EVENT-0004(LAB-02)
+rule D5 6  EVENT-0008(LAB-03) EVENT-0012(LAB-03) EVENT-0013(LAB-02) EVENT-0014(LAB-01) EVENT-0017(LAB-01) EVENT-0020(LAB-02)
+total findings 11 excluded 2

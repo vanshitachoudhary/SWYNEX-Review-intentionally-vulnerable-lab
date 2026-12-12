@@ -1,0 +1,3 @@
+event_id,asset,service,severity,event_type,decision
+EVENT-9501,LAB-03,Repair,high,login,review
+EVENT-9501,LAB-03,Repair,high,login,review

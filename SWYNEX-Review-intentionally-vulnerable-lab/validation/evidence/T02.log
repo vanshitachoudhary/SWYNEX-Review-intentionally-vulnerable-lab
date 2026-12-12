@@ -1,0 +1,10 @@
+$ review_lab.py --input validation/test-inputs/T02_empty_header_only.csv --out-dir validation/test-output/T02 --baseline input/log_analysis_task2.csv
+exit code: 0
+--- stdout ---
+Input: validation/test-inputs/T02_empty_header_only.csv  rows read: 0
+Baseline: baseline loaded from input/log_analysis_task2.csv (3 assets)
+Valid: 0  Rejected: 0  Findings: 0  No-finding: 0  Excluded (Task 2 FP): 0
+Findings by rule: {}
+WARNING: no valid records; outputs are header-only.
+Wrote outputs to validation/test-output/T02
+--- stderr ---

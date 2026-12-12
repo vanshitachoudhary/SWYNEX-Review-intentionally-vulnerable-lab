@@ -1,0 +1,5 @@
+$ review_lab.py --input validation/test-inputs/T08_missing_column.csv --out-dir validation/test-output/T08 --baseline input/log_analysis_task2.csv
+exit code: 2
+--- stdout ---
+ERROR: missing required column(s): decision
+--- stderr ---
